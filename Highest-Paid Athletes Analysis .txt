@@ -1,0 +1,34 @@
+PROJE ADI: 📊 Küresel Spor Ekonomisi: En Çok Kazanan Sporcuların Finansal Analizi ve Trend Dashboard Sistemi 🏆
+
+UYGULAMA LİNKİ (Hugging Face): https://huggingface.co/spaces/zeynepptkn/highest-paid-athletes-analysis
+
+PROJE ÖZETİ: 🌍 Bu çalışma, 1990-2020 yılları arasında dünyanın en çok kazanan sporcularının verilerini (kazanç miktarları, spor dalları, milliyetler ve zaman içindeki değişimler) analiz ederek spor endüstrisinin devasa ekonomik büyümesini ortaya koymak amacıyla geliştirilmiştir. Veri bilimi teknikleri kullanılarak; ham Forbes verileri interaktif görselleştirmelere dönüştürülmüştür. Proje, hangi spor dallarının daha fazla servet ürettiğini ve ekonomik gücün ABD odaklı yapıdan küresel bir modele nasıl evrildiğini analiz eden bir dashboard sunar.
+
+KULLANILAN TEKNİKLER & MODELLER:
+
+    Veri Manipülasyonu (Pandas): 🐼 Ham CSV verisindeki spor dalları isimlerindeki yazım hatalarını (küçük/büyük harf farkları) temizlemek ve yıllık toplam kazançları hesaplamak için kullanılmıştır.
+
+    İnteraktif Görselleştirme (Plotly Express): 📈 Durağan grafikler yerine; kullanıcıyla etkileşime giren, zaman tüneli üzerinde hareket eden (Animated Bar Race), hiyerarşik yapıyı gösteren (Sunburst) ve sektörel dağılımı özetleyen grafik sistemleri kurulmuştur.
+
+    Zaman Serisi Analizi: ⏳ 30 yıllık periyotta kazançların nasıl katlanarak arttığını ve enflasyonun sporcu gelirleri üzerindeki etkisini gözlemlemek için uygulanmıştır.
+
+VERİ ÖN İŞLEME (PREPROCESSING):
+
+    Data Cleaning (Veri Temizleme): 🧹 "Sport" sütunundaki mükerrer kayıtlar (Örn: 'basketball' ve 'Basketball') birleştirilmiş, eksik veriler temizlenerek görselleştirmelerin tutarlılığı artırılmıştır.
+
+    Feature Transformation: 🖇️ Sporcuların milliyetleri ve branşları gruplandırılarak yıllık bazda "Total Earnings" (Toplam Kazanç) payları hesaplanmış, analiz için anlamlı hiyerarşik katmanlar oluşturulmuştur.
+
+ÖNEMLİ SONUÇLAR:
+
+    Endüstriyel Büyüme: 📈 1990'larda 400 milyon dolar seviyesinde olan toplam sporcu kazançlarının, 2020'ye gelindiğinde 800 milyon doları aşarak devasa bir ticari enflasyona uğradığı saptanmıştır.
+    Küreselleşme Etkisi: 🌎 Başlangıçta ABD pazarının mutlak hakimiyetinde olan listede; zamanla Portekiz, Arjantin ve İsviçre gibi ülkelerden gelen sporcuların payının artması, servetin coğrafi olarak çeşitlendiğini kanıtlamıştır.
+    Branş Liderliği: 🏀 Basketbol ve Boks dallarının tarihsel olarak en çok sporcu barındıran sektörler olduğu, ancak Futbol (Soccer) branşının son on yılda bireysel kazançlarda zirveye tırmandığı gözlemlenmiştir.
+
+NOTLAR:
+
+    Arayüz: 🎨 Streamlit kütüphanesi ile hazırlanan interaktif panel sayesinde; kullanıcılar "Play" butonuyla yıllara göre kazanç yarışını izleyebilir ve Sunburst grafiğiyle spor-ülke-sporcu hiyerarşisini detaylı inceleyebilir.
+    Canlı Dağıtım: ☁️ Hazırlanan sistem, tüm interaktif özelliklerini koruyarak Hugging Face Spaces üzerinden global erişime ve akademik sunuma hazır hale getirilmiştir.
+
+Hazırlayan: Zeynep Tekin
+
+Tarih: 26.03.2026
